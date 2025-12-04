@@ -1,0 +1,5 @@
+aliyun_base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+aliyun_api_key: sk-78030cca79064ab68e321aa59c2213e9
+
+deepseek_base_url: https://api.deepseek.com/v1
+deepseek_api_key: sk-c717e071fa7d4ff79591c1d359db7cfc

@@ -1,0 +1,2 @@
+#!/bin/bash
+python3 /app/InfiAgent/examples/DA-Agent/eval_closed_form.py --questions_file_path /app/InfiAgent/examples/DA-Agent/data/da-dev-questions.jsonl --labels_file_path  /app/InfiAgent/examples/DA-Agent/data/da-dev-labels.jsonl --responses_file_path /app/result/dabench_result.jsonl
